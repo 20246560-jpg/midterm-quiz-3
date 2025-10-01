@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout Example</title>
+    <style>
+        /* Container */
+        .container {
+            width: 1200px;
+            margin: 0 auto;
+            background-color: #f4f4f4;
+            border: 1px solid #ccc;
+        }
+
+        /* Header */
+        .header {
+            background-color: #999;
+            text-align: center;
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* Body Content Layout */
+        .body-content {
+            display: flex;
+        }
+
+        /* Navigation (Left) */
+        .left {
+            width: 200px;
+            background-color: #bbb;
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* Main Content (Center) */
+        .center {
+            width: 680px;
+            background-color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Sidebar Widgets (Right) */
+        .right {
+            width: 200px;
+            background-color: #bbb;
+            padding: 20px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        /* Footer */
+        .footer {
+            background-color: #999;
+            text-align: center;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">Header Section</div>
+
+        <!-- Body Content -->
+        <div class="body-content">
+            <div class="left">Navigation Links</div>
+            <div class="center">Main Content <br> This is where the article or main text will go.</div>
+            <div class="right">Sidebar Widgets</div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">Footer Section</div>
+    </div>
+</body>
+</html>
